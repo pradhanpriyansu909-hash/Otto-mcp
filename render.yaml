@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: all-in-one-assistant-mcp
+    runtime: docker
+    plan: free
+    healthCheckPath: /
